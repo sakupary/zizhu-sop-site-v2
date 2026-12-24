@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>资助站工作 SOP 与资料库</title>
+  <meta name="description" content="大数据筑梦资助站工作 SOP 与公开资料库：14 项工作流程、政策文件、培训课件、模板，支持搜索、预览、下载与完成进度。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark" aria-hidden="true">助</span>
+        <span class="brand-text">
+          <strong>大数据筑梦资助站</strong>
+          <small>工作 SOP 与资料库</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#workflow">工作流程</a>
+        <a href="#library">资料库</a>
+        <a href="#special">专项查询</a>
+        <a href="#calendar">时间表</a>
+        <a href="#usb">U 盘清单</a>
+        <a href="#rules">站内约定</a>
+      </nav>
+      <button class="nav-search" id="nav-search" type="button" aria-label="搜索本站">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">2026—2027 学年 · 公开版</span>
+          <h1 id="hero-title">资助站工作<br><span>SOP 与资料库</span></h1>
+          <p class="hero-lead">查工作流程、找资料、看时间表。把每年都在做的事，整理成一份能直接照着做的说明书。</p>
+
+          <div class="hero-search">
+            <label class="sr-only" for="global-search">搜索本站</label>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg>
+            <input id="global-search" type="search" placeholder="搜索流程、资料、疾病、户籍地…" autocomplete="off">
+            <button id="search-clear" class="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
+            <div id="search-panel" class="search-panel" hidden></div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#workflow">开始查流程</a>
+            <a class="btn btn-ghost" href="#library">打开资料库</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="站点数据概览">
+          <div class="stat">
+            <strong id="stat-sops">14</strong>
+            <span>项工作 SOP</span>
+          </div>
+          <div class="stat">
+            <strong id="stat-docs">38</strong>
+            <span>份公开资料</span>
+          </div>
+          <div class="stat">
+            <strong id="stat-diseases">31</strong>
+            <span>种疾病定义</span>
+          </div>
+          <div class="stat">
+            <strong id="stat-lists">7</strong>
+            <span>份户籍名单</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title">
+            <span class="section-index">01</span>
+            <h2>工作流程</h2>
+          </div>
+          <p>14 项工作，按“什么时候做 → 要做的事 → 小贴士 → 要交 / 要存档”整理。做完一项，点右边的圆圈打勾，进度会保存在这台电脑上。</p>
+        </div>
+
+        <div class="progress-card">
+          <div class="progress-top">
+            <span>我的完成进度</span>
+            <strong id="sop-progress-label">0 / 14</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="SOP 完成进度" aria-valuemin="0" aria-valuemax="14" aria-valuenow="0" id="sop-progress-track">
+            <div id="sop-progress-bar"></div>
+          </div>
+          <div class="progress-actions">
+            <button class="btn btn-small" id="expand-all" type="button">全部展开</button>
+            <button class="btn btn-small" id="collapse-all" type="button">全部收起</button>
+            <button class="btn btn-small btn-danger" id="reset-progress" type="button">重置进度</button>
+          </div>
+        </div>
+
+        <div id="sop-list" class="sop-list"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="library">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title">
+            <span class="section-index">02</span>
+            <h2>资料库</h2>
+          </div>
+          <p>政策文件、培训课件、活动方案和模板。支持按类别筛选、搜索，点开可直接预览，也可以下载原文件或 PDF 版。</p>
+        </div>
+
+        <div class="library-tools">
+          <div id="doc-filters" class="chips" aria-label="资料分类"></div>
+          <div class="doc-search">
+            <label class="sr-only" for="doc-search">搜索资料库</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.2 4.2"/></svg>
+            <input id="doc-search" type="search" placeholder="搜索资料名称或内容…" autocomplete="off">
+          </div>
+        </div>
+        <div id="doc-count" class="result-summary"></div>
+        <div id="doc-grid" class="doc-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="special">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title">
+            <span class="section-index">03</span>
+            <h2>专项查询</h2>
+          </div>
+          <p>贫困认定里最常被问的两件事：户籍地算哪一类、这个病算不算重大疾病。这里直接对照名单和定义查，不用翻 PDF。</p>
+        </div>
+
+        <div class="special-grid">
+          <div class="query-card">
+            <div class="query-kicker">户籍地参考</div>
+            <h3>我的户籍地算哪一类？</h3>
+            <p>输入县 / 市名，在 7 份参考名单里逐字匹配。一个地方可能同时命中多个名单，比如阳山县既是原扶贫重点县，又是革命老区县。</p>
+            <label class="sr-only" for="county-search">搜索户籍地</label>
+            <input id="county-search" class="query-input" type="search" placeholder="输入县 / 市名，如 阳山县、恩平" autocomplete="off">
+            <div id="county-results" class="query-results"></div>
+          </div>
+
+          <div class="query-card">
+            <div class="query-kicker">疾病定义</div>
+            <h3>这个病算重大疾病吗？</h3>
+            <p>对照 28 种重度 + 3 种轻度疾病的官方定义。点开每一条可以看完整说明，具体以诊断和审核结论为准。</p>
+            <label class="sr-only" for="disease-search">搜索疾病</label>
+            <input id="disease-search" class="query-input" type="search" placeholder="输入疾病名称，如 肺癌、恶性肿瘤" autocomplete="off">
+            <div id="disease-list" class="disease-list"></div>
+          </div>
+        </div>
+
+        <details class="notice-box" id="notice-box">
+          <summary>2026—2027 学年认定通知要点与材料要求</summary>
+          <div id="notice-content" class="notice-content"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="calendar">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title">
+            <span class="section-index">04</span>
+            <h2>全年时间表</h2>
+          </div>
+          <p>按月份排一遍，心里有个数。能提前准备的尽量提前，9 月和 11 月最忙。</p>
+        </div>
+        <div id="calendar-list" class="calendar-list"></div>
+      </div>
+    </section>
+
+    <section class="section" id="usb">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title">
+            <span class="section-index">05</span>
+            <h2>U 盘里有什么</h2>
+          </div>
+          <p>一届一届往下传的东西。动手前先翻 U 盘，做完再把新东西存回去。</p>
+        </div>
+        <div id="usb-list" class="usb-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="rules">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title">
+            <span class="section-index">06</span>
+            <h2>站内约定</h2>
+          </div>
+          <p>几条做事的原则，还有“哪些事不归我们管”。先看这里，能少走很多弯路。</p>
+        </div>
+        <div id="rules-list" class="rule-grid"></div>
+        <div class="notours-box">
+          <h3>这些不归我们管</h3>
+          <ul id="notours-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <span class="section-index">07</span>
+            <h2>这份网站怎么用</h2>
+            <ol class="about-steps">
+              <li><strong>查流程：</strong>在工作流程里点开对应的 SOP，按“要做的事”一步一步做。</li>
+              <li><strong>找资料：</strong>去资料库按类别筛选，或直接搜索；点“预览”先看内容，再决定要不要下载。</li>
+              <li><strong>做记录：</strong>做完一项就点圆圈打勾，进度会保存在你当前使用的浏览器里。</li>
+            </ol>
+          </div>
+          <div class="about-note">
+            <span class="section-index">公开</span>
+            <h2>关于资料</h2>
+            <p id="about-note"></p>
+            <p>本站是工作参考，具体政策、时间、材料要求以学校和学院最新通知为准。涉及个人隐私的材料请勿在公开渠道传播。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>大数据筑梦资助站</strong>
+        <span>工作 SOP 与资料库 · 2026—2027 学年 · 公开版</span>
+      </div>
+      <div class="footer-meta" id="footer-meta"></div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="回到顶部">↑</button>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <div class="modal-heading">
+          <span class="modal-cat" id="modal-cat"></span>
+          <h2 id="modal-title"></h2>
+        </div>
+        <div class="modal-actions">
+          <a class="btn btn-small btn-primary" id="modal-download" href="#" download>下载</a>
+          <button class="icon-btn" id="modal-close" type="button" aria-label="关闭预览">×</button>
+        </div>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data/site.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
